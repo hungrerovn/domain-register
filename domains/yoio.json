@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "bitchballout",
+    "email": "max928797@gmail.com"
+  },
+  "domain": "is-a-app.indevs.in",
+  "subdomain": "yoio",
+  "records": {
+    "CNAME": "yoio-2tq.pages.dev"
+  },
+  "proxied": false
+}
