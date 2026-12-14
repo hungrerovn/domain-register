@@ -16,6 +16,9 @@ Currently, **Hrv Clan** supports registration under the following domains:
 | `is-a-dev.indevs.in` | For Developers | ✅ Active |
 | `is-a-app.indevs.in` | For Applications/Web Apps | ✅ Active |
 | `is-a-mail.indevs.in` | For Email/Web Mail | ✅ Active |
+| `space.nx.kg` | For Everyone (Portfolios, Blogs, Communities, Personal Sites) | ✅ Active |
+
+> **Note:** `space.nx.kg` runs on deSEC, so Cloudflare proxy is not available there. Always set `"proxied": false` for this domain.
 
 ## 📄 Sample JSON File Structure
 ```json
